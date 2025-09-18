@@ -1,0 +1,1 @@
+Welcome to the blakewithapple wiki! This wiki is not used for information, but for hosting the blakewithapple email notices. With this being said, only BWA employees and trusted volunteers may modify this wiki's files.
